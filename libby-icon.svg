@@ -1,15 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<defs>
-<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0%" stop-color="#FFE68A"/>
-<stop offset="52%" stop-color="#FFC9DC"/>
-<stop offset="100%" stop-color="#CDE7FF"/>
-</linearGradient>
-</defs>
-<rect width="64" height="64" rx="16" fill="url(#g)"/>
-<circle cx="32" cy="34" r="14" fill="#fff9fd" opacity="0.95"/>
-<path d="M32 23 C18 10 11 21 16 29 C20 35 26 35 32 29 C38 35 44 35 48 29 C53 21 46 10 32 23Z" fill="#F39BBC" stroke="#D46B95" stroke-width="1.5"/>
-<path d="M30 29 L24 43 L31 39 L32 48 L34 30 L40 43 L33 39 L32 48 Z" fill="#E98DB2" stroke="#D46B95" stroke-width="1"/>
-<text x="32" y="39" text-anchor="middle" font-size="14" font-family="Arial, sans-serif" font-weight="700" fill="#7A628D">L</text>
-<path d="M51 15 l2 4 4 2 -4 2 -2 4 -2 -4 -4 -2 4 -2z" fill="#FFE680"/>
-</svg>
+<defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#FCD5E5"/><stop offset="100%" stop-color="#D2E8FF"/></linearGradient><linearGradient id="bow" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#FFD3E5"/><stop offset="100%" stop-color="#EC94B9"/></linearGradient></defs>
+<rect width="64" height="64" rx="16" fill="url(#bg)"/>
+<g stroke="#C56C98" stroke-width="1.5" stroke-linejoin="round">
+<path d="M29 32 Q26 43 16 53 L26 50 L30 57 Q34 43 35 33 M35 32 Q38 43 48 53 L38 50 L34 57 Q30 43 29 33" fill="#EDA1C0"/>
+<path d="M32 27 C25 20 9 10 9 23 C9 37 20 40 32 32 C44 40 55 37 55 23 C55 10 39 20 32 27Z" fill="url(#bow)"/>
+<path d="M15 24 Q22 25 28 30 M49 24 Q42 25 36 30" fill="none" stroke="#D781AA" stroke-linecap="round"/>
+<rect x="27" y="24" width="10" height="12" rx="4" fill="#FFD5E5"/>
+</g></svg>
